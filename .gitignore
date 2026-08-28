@@ -1,0 +1,14 @@
+# Gradle
+.gradle/
+build/
+*.hprof
+
+# Android
+local.properties
+*.keystore
+*.jks
+
+# IDE
+.idea/
+*.iml
+.DS_Store

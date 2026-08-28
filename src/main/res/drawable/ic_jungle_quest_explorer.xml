@@ -1,0 +1,35 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="96dp"
+    android:height="96dp"
+    android:viewportWidth="96"
+    android:viewportHeight="96">
+  <!--
+    FMSS's own exploration robot (jungle_quest_steps.md Section 13): culture-independent,
+    genderless, no human features, original geometric design. Never harmed/animated
+    into danger — see games/jungle-quest/README.md child-safety notes.
+  -->
+  <path
+      android:fillColor="#2371E6"
+      android:pathData="M28,40 h40 a8,8 0 0 1 8,8 v22 a8,8 0 0 1 -8,8 h-40 a8,8 0 0 1 -8,-8 v-22 a8,8 0 0 1 8,-8 Z"/>
+  <path
+      android:fillColor="#FFFFFF"
+      android:pathData="M38,54 a6,6 0 1 1 0.001,0 Z"/>
+  <path
+      android:fillColor="#FFFFFF"
+      android:pathData="M58,54 a6,6 0 1 1 0.001,0 Z"/>
+  <path
+      android:fillColor="#2371E6"
+      android:pathData="M40,68 h16 a2,2 0 0 1 2,2 v0 a2,2 0 0 1 -2,2 h-16 a2,2 0 0 1 -2,-2 v0 a2,2 0 0 1 2,-2 Z"/>
+  <path
+      android:fillColor="#F4A93B"
+      android:pathData="M46,16 h4 v18 h-4 Z"/>
+  <path
+      android:fillColor="#F4A93B"
+      android:pathData="M48,12 a6,6 0 1 1 -0.001,0 Z"/>
+  <path
+      android:fillColor="#8AB6F9"
+      android:pathData="M14,52 h10 v14 h-10 a5,5 0 0 1 -5,-5 v-4 a5,5 0 0 1 5,-5 Z"/>
+  <path
+      android:fillColor="#8AB6F9"
+      android:pathData="M82,52 h-10 v14 h10 a5,5 0 0 0 5,-5 v-4 a5,5 0 0 0 -5,-5 Z"/>
+</vector>

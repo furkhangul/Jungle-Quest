@@ -1,0 +1,198 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Metadata -->
+    <string name="game_jungle_quest_title">Jungle Quest</string>
+    <string name="game_jungle_quest_description">Solve learning challenges and choose the correct path along the jungle trail.</string>
+    <string name="game_jungle_quest_category">General Education</string>
+    <string name="game_jungle_quest_duration">4–8 min</string>
+
+    <!-- How to play -->
+    <string name="game_jungle_quest_how_1">Read the learning task shown at the top of the screen.</string>
+    <string name="game_jungle_quest_how_2">Look at the gates when the explorer reaches a checkpoint.</string>
+    <string name="game_jungle_quest_how_3">Choose the path or target with the correct answer.</string>
+    <string name="game_jungle_quest_how_4">If you are wrong, read the hint and try again.</string>
+    <string name="game_jungle_quest_how_5">Complete every checkpoint to finish the jungle trail.</string>
+
+    <!-- Settings -->
+    <string name="game_jungle_quest_setting_subject_label">Subject</string>
+    <string name="game_jungle_quest_setting_subject_math">Math</string>
+    <string name="game_jungle_quest_setting_subject_language">Language</string>
+    <string name="game_jungle_quest_setting_subject_mixed">Mixed</string>
+    <string name="game_jungle_quest_setting_player_mode_label">Players</string>
+    <string name="game_jungle_quest_setting_player_mode_solo">Solo</string>
+    <string name="game_jungle_quest_setting_player_mode_one_vs_one">1 vs 1</string>
+    <string name="game_jungle_quest_setting_difficulty_label">Difficulty</string>
+    <string name="game_jungle_quest_setting_difficulty_easy">Easy</string>
+    <string name="game_jungle_quest_setting_difficulty_medium">Medium</string>
+    <string name="game_jungle_quest_setting_difficulty_hard">Hard</string>
+    <string name="game_jungle_quest_setting_option_count_label">Number of Paths</string>
+    <string name="game_jungle_quest_setting_option_count_mixed">Mixed</string>
+    <string name="game_jungle_quest_setting_checkpoint_count_label">Number of Questions</string>
+    <string name="game_jungle_quest_setting_time_limit_label">Time Limit</string>
+    <string name="game_jungle_quest_setting_time_limit_untimed">No Limit</string>
+    <string name="game_jungle_quest_setting_effects_label">Effects</string>
+    <string name="game_jungle_quest_setting_hints_label">Allow Hints</string>
+
+    <!-- Tutorial -->
+    <string name="game_jungle_quest_tutorial_title">How to Explore</string>
+    <string name="game_jungle_quest_tutorial_step_1">Your explorer walks the jungle trail with you.</string>
+    <string name="game_jungle_quest_tutorial_step_2">At each checkpoint, read the task shown above the trail.</string>
+    <string name="game_jungle_quest_tutorial_step_3">Tap the gate or path with the correct answer to continue.</string>
+    <string name="game_jungle_quest_tutorial_step_4">A wrong answer never hurts your explorer — just try again.</string>
+    <string name="game_jungle_quest_tutorial_continue">Start Exploring</string>
+
+    <string name="game_jungle_quest_character_select_title">Choose Your Companion</string>
+    <string name="game_jungle_quest_character_select_title_for_player">%1$s: Choose Your Companion</string>
+    <string name="game_jungle_quest_character_select_subtitle">Pick who will walk the trail with you</string>
+    <string name="game_jungle_quest_character_select_taken_suffix">, already taken</string>
+    <string name="game_jungle_quest_mascot_fox">Fox</string>
+    <string name="game_jungle_quest_mascot_bunny">Bunny</string>
+    <string name="game_jungle_quest_mascot_panda">Panda</string>
+    <string name="game_jungle_quest_mascot_cat">Cat</string>
+    <string name="game_jungle_quest_mascot_lion">Lion</string>
+
+    <!-- Players -->
+    <string name="game_jungle_quest_player_one">Explorer 1</string>
+    <string name="game_jungle_quest_player_two">Explorer 2</string>
+
+    <!-- Countdown -->
+    <string name="game_jungle_quest_countdown_go">Go!</string>
+
+    <!-- In-game -->
+    <string name="game_jungle_quest_upcoming_questions">%1$d ahead</string>
+    <string name="game_jungle_quest_correct">Correct!</string>
+    <string name="game_jungle_quest_try_again">Not quite — try again.</string>
+    <string name="game_jungle_quest_hint_button">Show Hint</string>
+    <string name="game_jungle_quest_checkpoint_complete">Checkpoint complete!</string>
+
+    <!-- Pause -->
+    <string name="game_jungle_quest_pause_resume">Resume</string>
+    <string name="game_jungle_quest_pause_hint">Show Hint</string>
+    <string name="game_jungle_quest_pause_restart">Restart Trail</string>
+    <string name="game_jungle_quest_pause_exit">Exit Game</string>
+
+    <!-- Exit confirmation -->
+    <string name="game_jungle_quest_exit_title">Exit the Trail?</string>
+    <string name="game_jungle_quest_exit_message">Your progress on this trail will be lost.</string>
+    <string name="game_jungle_quest_exit_confirm">Exit</string>
+    <string name="game_jungle_quest_exit_cancel">Cancel</string>
+
+    <!-- Result -->
+    <string name="game_jungle_quest_result_title">Trail Complete!</string>
+    <string name="game_jungle_quest_result_winner">%1$s wins!</string>
+    <string name="game_jungle_quest_result_draw">Great exploring — it\'s a tie!</string>
+    <string name="game_jungle_quest_result_checkpoints">Checkpoints completed: %1$d</string>
+    <string name="game_jungle_quest_result_correct">Correct answers: %1$d</string>
+    <string name="game_jungle_quest_result_wrong">Tries needed: %1$d</string>
+    <string name="game_jungle_quest_result_accuracy">Accuracy: %1$d%%</string>
+    <string name="game_jungle_quest_result_best_streak">Best streak: %1$d</string>
+    <string name="game_jungle_quest_result_total_score">Score: %1$d</string>
+    <string name="game_jungle_quest_result_stat_score_label">Score</string>
+    <string name="game_jungle_quest_result_stat_checkpoints_label">Checkpoints</string>
+    <string name="game_jungle_quest_result_stat_correct_label">Correct</string>
+    <string name="game_jungle_quest_result_stat_tries_label">Tries</string>
+    <string name="game_jungle_quest_result_stat_accuracy_label">Accuracy</string>
+    <string name="game_jungle_quest_result_stat_streak_label">Best Streak</string>
+    <string name="game_jungle_quest_result_practice_hint">You can practice a little more with %1$s challenges.</string>
+    <string name="game_jungle_quest_result_play_again">Play Again</string>
+    <string name="game_jungle_quest_result_change_settings">Change Settings</string>
+    <string name="game_jungle_quest_result_back_to_games">Back to Games</string>
+
+    <!-- Errors -->
+    <string name="game_jungle_quest_error_content_unavailable">This trail\'s content could not be loaded. Please try again.</string>
+    <string name="game_jungle_quest_error_insufficient_content">Not enough challenges are available for these settings yet.</string>
+
+    <!-- Accessibility -->
+    <string name="game_jungle_quest_settings">Settings</string>
+    <string name="game_jungle_quest_a11y_option_number">%1$d</string>
+    <string name="game_jungle_quest_a11y_gate_correct_suffix">, correct</string>
+    <string name="game_jungle_quest_a11y_gate_incorrect_suffix">, try another one</string>
+    <string name="game_jungle_quest_a11y_shape_triangle">Triangle</string>
+    <string name="game_jungle_quest_a11y_shape_circle">Circle</string>
+    <string name="game_jungle_quest_a11y_shape_square">Square</string>
+
+    <!-- Content: Math (shared numeric concept across all languages, own translated prompts) -->
+    <string name="game_jungle_quest_content_math_preschool_shape_prompt">Choose the gate with the triangle.</string>
+    <string name="game_jungle_quest_content_math_preschool_biggest_prompt">Choose the path with the biggest number.</string>
+    <string name="game_jungle_quest_content_math_grade1_addition_prompt">Choose the path with the result of 9 + 6.</string>
+    <string name="game_jungle_quest_content_math_grade1_subtraction_prompt">Choose the path with the result of 12 − 5.</string>
+    <string name="game_jungle_quest_content_math_grade2_odd_one_out_prompt">Find the odd number in the group.</string>
+    <string name="game_jungle_quest_content_math_grade2_ascending_prompt">Tap the numbers in order from smallest to biggest.</string>
+    <string name="game_jungle_quest_content_math_grade2_multiples_of_3_prompt">Choose every multiple of 3.</string>
+    <string name="game_jungle_quest_content_math_grade2_match_result_prompt">Choose the expression whose result is 18.</string>
+    <string name="game_jungle_quest_content_math_addition_prompt">Choose the path with the result of %1$d + %2$d.</string>
+    <string name="game_jungle_quest_content_math_subtraction_prompt">Choose the path with the result of %1$d − %2$d.</string>
+    <string name="game_jungle_quest_content_math_multiplication_prompt">Choose the path with the result of %1$d × %2$d.</string>
+    <string name="game_jungle_quest_content_math_division_prompt">Choose the path with the result of %1$d ÷ %2$d.</string>
+    <string name="game_jungle_quest_content_math_smallest_prompt">Choose the path with the smallest number.</string>
+    <string name="game_jungle_quest_content_math_descending_prompt">Tap the numbers in order from biggest to smallest.</string>
+    <string name="game_jungle_quest_content_math_multiples_prompt">Choose every multiple of %1$d.</string>
+    <string name="game_jungle_quest_content_math_match_result_prompt">Choose the expression whose result is %1$d.</string>
+
+    <!-- Content: Language (EN) -->
+    <string name="game_jungle_quest_content_language_starts_with_prompt">Choose the word that starts with the letter B.</string>
+    <string name="game_jungle_quest_content_language_starts_with_opt_1">Ball</string>
+    <string name="game_jungle_quest_content_language_starts_with_opt_2">Cat</string>
+    <string name="game_jungle_quest_content_language_starts_with_opt_3">Sun</string>
+    <string name="game_jungle_quest_content_language_living_prompt">Choose the living thing.</string>
+    <string name="game_jungle_quest_content_language_living_opt_1">Dog</string>
+    <string name="game_jungle_quest_content_language_living_opt_2">Chair</string>
+    <string name="game_jungle_quest_content_language_living_opt_3">Car</string>
+    <string name="game_jungle_quest_content_language_mismatch_prompt">Choose the word that does not belong with the others.</string>
+    <string name="game_jungle_quest_content_language_mismatch_opt_1">Apple</string>
+    <string name="game_jungle_quest_content_language_mismatch_opt_2">Banana</string>
+    <string name="game_jungle_quest_content_language_mismatch_opt_3">Pencil</string>
+    <string name="game_jungle_quest_content_language_mismatch_opt_4">Orange</string>
+
+    <!-- Content: Language (EN) — fruit / animal / object categories, emoji-led -->
+    <string name="game_jungle_quest_content_language_pick_fruit_prompt">Choose the fruit.</string>
+    <string name="game_jungle_quest_content_language_pick_animal_prompt">Choose the animal.</string>
+    <string name="game_jungle_quest_content_language_pick_object_prompt">Choose the object.</string>
+    <string name="game_jungle_quest_content_language_collect_fruit_prompt">Collect every fruit.</string>
+    <string name="game_jungle_quest_content_language_collect_animal_prompt">Collect every animal.</string>
+    <string name="game_jungle_quest_content_language_collect_object_prompt">Collect every object.</string>
+
+    <string name="game_jungle_quest_content_word_apple">🍎</string>
+    <string name="game_jungle_quest_content_word_banana">🍌</string>
+    <string name="game_jungle_quest_content_word_orange">🍊</string>
+    <string name="game_jungle_quest_content_word_grape">🍇</string>
+    <string name="game_jungle_quest_content_word_strawberry">🍓</string>
+    <string name="game_jungle_quest_content_word_watermelon">🍉</string>
+    <string name="game_jungle_quest_content_word_pineapple">🍍</string>
+    <string name="game_jungle_quest_content_word_cherry">🍒</string>
+    <string name="game_jungle_quest_content_word_lemon">🍋</string>
+    <string name="game_jungle_quest_content_word_mango">🥭</string>
+    <string name="game_jungle_quest_content_word_cat">🐱</string>
+    <string name="game_jungle_quest_content_word_dog">🐶</string>
+    <string name="game_jungle_quest_content_word_bird">🐦</string>
+    <string name="game_jungle_quest_content_word_fish">🐟</string>
+    <string name="game_jungle_quest_content_word_horse">🐴</string>
+    <string name="game_jungle_quest_content_word_cow">🐮</string>
+    <string name="game_jungle_quest_content_word_sheep">🐑</string>
+    <string name="game_jungle_quest_content_word_chicken">🐔</string>
+    <string name="game_jungle_quest_content_word_turtle">🐢</string>
+    <string name="game_jungle_quest_content_word_elephant">🐘</string>
+    <string name="game_jungle_quest_content_word_chair">🪑</string>
+    <string name="game_jungle_quest_content_word_door">🚪</string>
+    <string name="game_jungle_quest_content_word_ball">⚽</string>
+    <string name="game_jungle_quest_content_word_car">🚗</string>
+    <string name="game_jungle_quest_content_word_book">📚</string>
+    <string name="game_jungle_quest_content_word_pencil">✏️</string>
+    <string name="game_jungle_quest_content_word_clock">🕐</string>
+    <string name="game_jungle_quest_content_word_key">🔑</string>
+    <string name="game_jungle_quest_content_word_umbrella">☂️</string>
+    <string name="game_jungle_quest_content_word_bicycle">🚲</string>
+
+    <plurals name="game_jungle_quest_setting_option_count_option">
+        <item quantity="one">%1$d path</item>
+        <item quantity="other">%1$d paths</item>
+    </plurals>
+    <plurals name="game_jungle_quest_setting_checkpoint_count_option">
+        <item quantity="one">%1$d checkpoint</item>
+        <item quantity="other">%1$d checkpoints</item>
+    </plurals>
+    <plurals name="game_jungle_quest_setting_time_limit_option">
+        <item quantity="one">%1$d second</item>
+        <item quantity="other">%1$d seconds</item>
+    </plurals>
+</resources>

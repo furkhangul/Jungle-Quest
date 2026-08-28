@@ -1,0 +1,198 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Metadata -->
+    <string name="game_jungle_quest_title">Safari ya Msituni</string>
+    <string name="game_jungle_quest_description">Tatua changamoto za kujifunza na uchague njia sahihi kwenye safari ya msituni.</string>
+    <string name="game_jungle_quest_category">Elimu ya Jumla</string>
+    <string name="game_jungle_quest_duration">dakika 4–8</string>
+
+    <!-- How to play -->
+    <string name="game_jungle_quest_how_1">Soma jukumu lililoonyeshwa juu ya skrini.</string>
+    <string name="game_jungle_quest_how_2">Angalia malango wakati msafiri anapofika kituoni.</string>
+    <string name="game_jungle_quest_how_3">Chagua njia au lengo lenye jibu sahihi.</string>
+    <string name="game_jungle_quest_how_4">Ukikosea, soma kidokezo kisha ujaribu tena.</string>
+    <string name="game_jungle_quest_how_5">Kamilisha vituo vyote ili kumaliza safari ya msituni.</string>
+
+    <!-- Settings -->
+    <string name="game_jungle_quest_setting_subject_label">Somo</string>
+    <string name="game_jungle_quest_setting_subject_math">Hisabati</string>
+    <string name="game_jungle_quest_setting_subject_language">Lugha</string>
+    <string name="game_jungle_quest_setting_subject_mixed">Mchanganyiko</string>
+    <string name="game_jungle_quest_setting_player_mode_label">Wachezaji</string>
+    <string name="game_jungle_quest_setting_player_mode_solo">Peke Yako</string>
+    <string name="game_jungle_quest_setting_player_mode_one_vs_one">Wachezaji Wawili</string>
+    <string name="game_jungle_quest_setting_difficulty_label">Kiwango</string>
+    <string name="game_jungle_quest_setting_difficulty_easy">Rahisi</string>
+    <string name="game_jungle_quest_setting_difficulty_medium">Wastani</string>
+    <string name="game_jungle_quest_setting_difficulty_hard">Ngumu</string>
+    <string name="game_jungle_quest_setting_option_count_label">Idadi ya Njia</string>
+    <string name="game_jungle_quest_setting_option_count_mixed">Mchanganyiko</string>
+    <string name="game_jungle_quest_setting_checkpoint_count_label">Idadi ya Maswali</string>
+    <string name="game_jungle_quest_setting_time_limit_label">Muda</string>
+    <string name="game_jungle_quest_setting_time_limit_untimed">Bila Kikomo</string>
+    <string name="game_jungle_quest_setting_effects_label">Athari</string>
+    <string name="game_jungle_quest_setting_hints_label">Ruhusu Vidokezo</string>
+
+    <!-- Tutorial -->
+    <string name="game_jungle_quest_tutorial_title">Jinsi ya Kuchunguza</string>
+    <string name="game_jungle_quest_tutorial_step_1">Msafiri wako anatembea kwenye njia ya msituni pamoja nawe.</string>
+    <string name="game_jungle_quest_tutorial_step_2">Katika kila kituo, soma jukumu lililoonyeshwa juu ya njia.</string>
+    <string name="game_jungle_quest_tutorial_step_3">Gusa lango au njia yenye jibu sahihi ili kuendelea.</string>
+    <string name="game_jungle_quest_tutorial_step_4">Jibu lisilo sahihi halimdhuru msafiri wako kamwe — jaribu tena tu.</string>
+    <string name="game_jungle_quest_tutorial_continue">Anza Kuchunguza</string>
+
+    <string name="game_jungle_quest_character_select_title">Chagua Rafiki Yako</string>
+    <string name="game_jungle_quest_character_select_title_for_player">%1$s: Chagua Rafiki Yako</string>
+    <string name="game_jungle_quest_character_select_subtitle">Chagua atakayetembea nawe njiani</string>
+    <string name="game_jungle_quest_character_select_taken_suffix">, tayari imechaguliwa</string>
+    <string name="game_jungle_quest_mascot_fox">Mbweha</string>
+    <string name="game_jungle_quest_mascot_bunny">Sungura</string>
+    <string name="game_jungle_quest_mascot_panda">Panda</string>
+    <string name="game_jungle_quest_mascot_cat">Paka</string>
+    <string name="game_jungle_quest_mascot_lion">Simba</string>
+
+    <!-- Players -->
+    <string name="game_jungle_quest_player_one">Msafiri 1</string>
+    <string name="game_jungle_quest_player_two">Msafiri 2</string>
+
+    <!-- Countdown -->
+    <string name="game_jungle_quest_countdown_go">Nenda!</string>
+
+    <!-- In-game -->
+    <string name="game_jungle_quest_upcoming_questions">Maswali %1$d yanakuja</string>
+    <string name="game_jungle_quest_correct">Sahihi!</string>
+    <string name="game_jungle_quest_try_again">Bado — jaribu tena.</string>
+    <string name="game_jungle_quest_hint_button">Onyesha Kidokezo</string>
+    <string name="game_jungle_quest_checkpoint_complete">Kituo kimekamilika!</string>
+
+    <!-- Pause -->
+    <string name="game_jungle_quest_pause_resume">Endelea</string>
+    <string name="game_jungle_quest_pause_hint">Onyesha Kidokezo</string>
+    <string name="game_jungle_quest_pause_restart">Anzisha Njia Upya</string>
+    <string name="game_jungle_quest_pause_exit">Toka Kwenye Mchezo</string>
+
+    <!-- Exit confirmation -->
+    <string name="game_jungle_quest_exit_title">Utoke Kwenye Njia?</string>
+    <string name="game_jungle_quest_exit_message">Maendeleo yako kwenye njia hii yatapotea.</string>
+    <string name="game_jungle_quest_exit_confirm">Toka</string>
+    <string name="game_jungle_quest_exit_cancel">Ghairi</string>
+
+    <!-- Result -->
+    <string name="game_jungle_quest_result_title">Njia Imekamilika!</string>
+    <string name="game_jungle_quest_result_winner">%1$s ameshinda!</string>
+    <string name="game_jungle_quest_result_draw">Uchunguzi mzuri — sare!</string>
+    <string name="game_jungle_quest_result_checkpoints">Vituo vilivyokamilika: %1$d</string>
+    <string name="game_jungle_quest_result_correct">Majibu sahihi: %1$d</string>
+    <string name="game_jungle_quest_result_wrong">Majaribio yaliyohitajika: %1$d</string>
+    <string name="game_jungle_quest_result_accuracy">Usahihi: %%%1$d</string>
+    <string name="game_jungle_quest_result_best_streak">Mfululizo bora: %1$d</string>
+    <string name="game_jungle_quest_result_total_score">Alama: %1$d</string>
+    <string name="game_jungle_quest_result_stat_score_label">Alama</string>
+    <string name="game_jungle_quest_result_stat_checkpoints_label">Vituo</string>
+    <string name="game_jungle_quest_result_stat_correct_label">Sahihi</string>
+    <string name="game_jungle_quest_result_stat_tries_label">Majaribio</string>
+    <string name="game_jungle_quest_result_stat_accuracy_label">Usahihi</string>
+    <string name="game_jungle_quest_result_stat_streak_label">Mfululizo Bora</string>
+    <string name="game_jungle_quest_result_practice_hint">Unaweza kufanya mazoezi zaidi kwenye changamoto za %1$s.</string>
+    <string name="game_jungle_quest_result_play_again">Cheza Tena</string>
+    <string name="game_jungle_quest_result_change_settings">Badilisha Mipangilio</string>
+    <string name="game_jungle_quest_result_back_to_games">Rudi kwenye Michezo</string>
+
+    <!-- Errors -->
+    <string name="game_jungle_quest_error_content_unavailable">Maudhui ya njia hii hayakuweza kupakiwa. Tafadhali jaribu tena.</string>
+    <string name="game_jungle_quest_error_insufficient_content">Bado hakuna changamoto za kutosha kwa mipangilio hii.</string>
+
+    <!-- Accessibility -->
+    <string name="game_jungle_quest_settings">Mipangilio</string>
+    <string name="game_jungle_quest_a11y_option_number">%1$d</string>
+    <string name="game_jungle_quest_a11y_gate_correct_suffix">, sahihi</string>
+    <string name="game_jungle_quest_a11y_gate_incorrect_suffix">, jaribu lingine</string>
+    <string name="game_jungle_quest_a11y_shape_triangle">Pembetatu</string>
+    <string name="game_jungle_quest_a11y_shape_circle">Duara</string>
+    <string name="game_jungle_quest_a11y_shape_square">Mraba</string>
+
+    <!-- Content: Hisabati -->
+    <string name="game_jungle_quest_content_math_preschool_shape_prompt">Chagua lango lenye pembetatu.</string>
+    <string name="game_jungle_quest_content_math_preschool_biggest_prompt">Chagua njia yenye nambari kubwa zaidi.</string>
+    <string name="game_jungle_quest_content_math_grade1_addition_prompt">Chagua njia yenye jibu la 9 + 6.</string>
+    <string name="game_jungle_quest_content_math_grade1_subtraction_prompt">Chagua njia yenye jibu la 12 − 5.</string>
+    <string name="game_jungle_quest_content_math_grade2_odd_one_out_prompt">Tafuta nambari isiyolingana katika kundi.</string>
+    <string name="game_jungle_quest_content_math_grade2_ascending_prompt">Gusa nambari kwa mpangilio kutoka ndogo hadi kubwa.</string>
+    <string name="game_jungle_quest_content_math_grade2_multiples_of_3_prompt">Chagua nambari zote zinazogawanyika kwa 3.</string>
+    <string name="game_jungle_quest_content_math_grade2_match_result_prompt">Chagua hesabu yenye jibu la 18.</string>
+    <string name="game_jungle_quest_content_math_addition_prompt">Chagua njia yenye jibu la %1$d + %2$d.</string>
+    <string name="game_jungle_quest_content_math_subtraction_prompt">Chagua njia yenye jibu la %1$d − %2$d.</string>
+    <string name="game_jungle_quest_content_math_multiplication_prompt">Chagua njia yenye jibu la %1$d × %2$d.</string>
+    <string name="game_jungle_quest_content_math_division_prompt">Chagua njia yenye jibu la %1$d ÷ %2$d.</string>
+    <string name="game_jungle_quest_content_math_smallest_prompt">Chagua njia yenye nambari ndogo zaidi.</string>
+    <string name="game_jungle_quest_content_math_descending_prompt">Gusa nambari kwa mpangilio kutoka kubwa hadi ndogo.</string>
+    <string name="game_jungle_quest_content_math_multiples_prompt">Chagua nambari zote zinazogawanyika kwa %1$d.</string>
+    <string name="game_jungle_quest_content_math_match_result_prompt">Chagua hesabu yenye jibu la %1$d.</string>
+
+    <!-- Content: Lugha (SW) -->
+    <string name="game_jungle_quest_content_language_starts_with_prompt">Chagua neno linaloanza na herufi M.</string>
+    <string name="game_jungle_quest_content_language_starts_with_opt_1">Mbwa</string>
+    <string name="game_jungle_quest_content_language_starts_with_opt_2">Paka</string>
+    <string name="game_jungle_quest_content_language_starts_with_opt_3">Jua</string>
+    <string name="game_jungle_quest_content_language_living_prompt">Chagua kiumbe hai.</string>
+    <string name="game_jungle_quest_content_language_living_opt_1">Paka</string>
+    <string name="game_jungle_quest_content_language_living_opt_2">Kiti</string>
+    <string name="game_jungle_quest_content_language_living_opt_3">Gari</string>
+    <string name="game_jungle_quest_content_language_mismatch_prompt">Chagua lisilo la kundi hili.</string>
+    <string name="game_jungle_quest_content_language_mismatch_opt_1">Tofaa</string>
+    <string name="game_jungle_quest_content_language_mismatch_opt_2">Ndizi</string>
+    <string name="game_jungle_quest_content_language_mismatch_opt_3">Penseli</string>
+    <string name="game_jungle_quest_content_language_mismatch_opt_4">Chungwa</string>
+
+    <!-- Content: Lugha (SW) — fruit / animal / object categories, emoji-led -->
+    <string name="game_jungle_quest_content_language_pick_fruit_prompt">Chagua tunda.</string>
+    <string name="game_jungle_quest_content_language_pick_animal_prompt">Chagua mnyama.</string>
+    <string name="game_jungle_quest_content_language_pick_object_prompt">Chagua kitu.</string>
+    <string name="game_jungle_quest_content_language_collect_fruit_prompt">Kusanya matunda yote.</string>
+    <string name="game_jungle_quest_content_language_collect_animal_prompt">Kusanya wanyama wote.</string>
+    <string name="game_jungle_quest_content_language_collect_object_prompt">Kusanya vitu vyote.</string>
+
+    <string name="game_jungle_quest_content_word_apple">🍎</string>
+    <string name="game_jungle_quest_content_word_banana">🍌</string>
+    <string name="game_jungle_quest_content_word_orange">🍊</string>
+    <string name="game_jungle_quest_content_word_grape">🍇</string>
+    <string name="game_jungle_quest_content_word_strawberry">🍓</string>
+    <string name="game_jungle_quest_content_word_watermelon">🍉</string>
+    <string name="game_jungle_quest_content_word_pineapple">🍍</string>
+    <string name="game_jungle_quest_content_word_cherry">🍒</string>
+    <string name="game_jungle_quest_content_word_lemon">🍋</string>
+    <string name="game_jungle_quest_content_word_mango">🥭</string>
+    <string name="game_jungle_quest_content_word_cat">🐱</string>
+    <string name="game_jungle_quest_content_word_dog">🐶</string>
+    <string name="game_jungle_quest_content_word_bird">🐦</string>
+    <string name="game_jungle_quest_content_word_fish">🐟</string>
+    <string name="game_jungle_quest_content_word_horse">🐴</string>
+    <string name="game_jungle_quest_content_word_cow">🐮</string>
+    <string name="game_jungle_quest_content_word_sheep">🐑</string>
+    <string name="game_jungle_quest_content_word_chicken">🐔</string>
+    <string name="game_jungle_quest_content_word_turtle">🐢</string>
+    <string name="game_jungle_quest_content_word_elephant">🐘</string>
+    <string name="game_jungle_quest_content_word_chair">🪑</string>
+    <string name="game_jungle_quest_content_word_door">🚪</string>
+    <string name="game_jungle_quest_content_word_ball">⚽</string>
+    <string name="game_jungle_quest_content_word_car">🚗</string>
+    <string name="game_jungle_quest_content_word_book">📚</string>
+    <string name="game_jungle_quest_content_word_pencil">✏️</string>
+    <string name="game_jungle_quest_content_word_clock">🕐</string>
+    <string name="game_jungle_quest_content_word_key">🔑</string>
+    <string name="game_jungle_quest_content_word_umbrella">☂️</string>
+    <string name="game_jungle_quest_content_word_bicycle">🚲</string>
+
+    <plurals name="game_jungle_quest_setting_option_count_option">
+        <item quantity="one">Njia %1$d</item>
+        <item quantity="other">Njia %1$d</item>
+    </plurals>
+    <plurals name="game_jungle_quest_setting_checkpoint_count_option">
+        <item quantity="one">Vituo %1$d</item>
+        <item quantity="other">Vituo %1$d</item>
+    </plurals>
+    <plurals name="game_jungle_quest_setting_time_limit_option">
+        <item quantity="one">Sekunde %1$d</item>
+        <item quantity="other">Sekunde %1$d</item>
+    </plurals>
+</resources>

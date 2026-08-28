@@ -1,0 +1,210 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Metadata -->
+    <string name="game_jungle_quest_title">رحلة استكشاف الغابة</string>
+    <string name="game_jungle_quest_description">حل تحديات تعليمية واختر المسار الصحيح خلال رحلة الغابة.</string>
+    <string name="game_jungle_quest_category">تعليم عام</string>
+    <string name="game_jungle_quest_duration">4–8 دقائق</string>
+
+    <!-- How to play -->
+    <string name="game_jungle_quest_how_1">اقرأ المهمة المعروضة أعلى الشاشة.</string>
+    <string name="game_jungle_quest_how_2">راقب البوابات عندما يصل المستكشف إلى نقطة توقف.</string>
+    <string name="game_jungle_quest_how_3">اختر المسار أو الهدف الذي يحمل الإجابة الصحيحة.</string>
+    <string name="game_jungle_quest_how_4">إذا أخطأت، اقرأ التلميح وحاول مرة أخرى.</string>
+    <string name="game_jungle_quest_how_5">أكمل جميع نقاط التوقف لإنهاء مسار الغابة.</string>
+
+    <!-- Settings -->
+    <string name="game_jungle_quest_setting_subject_label">المادة</string>
+    <string name="game_jungle_quest_setting_subject_math">الرياضيات</string>
+    <string name="game_jungle_quest_setting_subject_language">اللغة</string>
+    <string name="game_jungle_quest_setting_subject_mixed">مختلط</string>
+    <string name="game_jungle_quest_setting_player_mode_label">اللاعبون</string>
+    <string name="game_jungle_quest_setting_player_mode_solo">فردي</string>
+    <string name="game_jungle_quest_setting_player_mode_one_vs_one">لاعبان</string>
+    <string name="game_jungle_quest_setting_difficulty_label">مستوى الصعوبة</string>
+    <string name="game_jungle_quest_setting_difficulty_easy">سهل</string>
+    <string name="game_jungle_quest_setting_difficulty_medium">متوسط</string>
+    <string name="game_jungle_quest_setting_difficulty_hard">صعب</string>
+    <string name="game_jungle_quest_setting_option_count_label">عدد المسارات</string>
+    <string name="game_jungle_quest_setting_option_count_mixed">مختلط</string>
+    <string name="game_jungle_quest_setting_checkpoint_count_label">عدد الأسئلة</string>
+    <string name="game_jungle_quest_setting_time_limit_label">الحد الزمني</string>
+    <string name="game_jungle_quest_setting_time_limit_untimed">بلا حد زمني</string>
+    <string name="game_jungle_quest_setting_effects_label">التأثيرات</string>
+    <string name="game_jungle_quest_setting_hints_label">السماح بالتلميحات</string>
+
+    <!-- Tutorial -->
+    <string name="game_jungle_quest_tutorial_title">كيف تستكشف</string>
+    <string name="game_jungle_quest_tutorial_step_1">يسير مستكشفك معك على مسار الغابة.</string>
+    <string name="game_jungle_quest_tutorial_step_2">في كل نقطة توقف، اقرأ المهمة المعروضة أعلى المسار.</string>
+    <string name="game_jungle_quest_tutorial_step_3">اضغط على البوابة أو المسار الذي يحمل الإجابة الصحيحة للمتابعة.</string>
+    <string name="game_jungle_quest_tutorial_step_4">الإجابة الخاطئة لا تؤذي مستكشفك أبدًا — فقط حاول مرة أخرى.</string>
+    <string name="game_jungle_quest_tutorial_continue">ابدأ الاستكشاف</string>
+
+    <string name="game_jungle_quest_character_select_title">اختر رفيقك</string>
+    <string name="game_jungle_quest_character_select_title_for_player">%1$s: اختر رفيقك</string>
+    <string name="game_jungle_quest_character_select_subtitle">اختر من سيمشي معك في الدرب</string>
+    <string name="game_jungle_quest_character_select_taken_suffix">، تم اختياره بالفعل</string>
+    <string name="game_jungle_quest_mascot_fox">ثعلب</string>
+    <string name="game_jungle_quest_mascot_bunny">أرنب</string>
+    <string name="game_jungle_quest_mascot_panda">باندا</string>
+    <string name="game_jungle_quest_mascot_cat">قطة</string>
+    <string name="game_jungle_quest_mascot_lion">أسد</string>
+
+    <!-- Players -->
+    <string name="game_jungle_quest_player_one">مستكشف 1</string>
+    <string name="game_jungle_quest_player_two">مستكشف 2</string>
+
+    <!-- Countdown -->
+    <string name="game_jungle_quest_countdown_go">انطلق!</string>
+
+    <!-- In-game -->
+    <string name="game_jungle_quest_upcoming_questions">%1$d أسئلة قادمة</string>
+    <string name="game_jungle_quest_correct">إجابة صحيحة!</string>
+    <string name="game_jungle_quest_try_again">ليست صحيحة — حاول مرة أخرى.</string>
+    <string name="game_jungle_quest_hint_button">إظهار التلميح</string>
+    <string name="game_jungle_quest_checkpoint_complete">تم إكمال نقطة التوقف!</string>
+
+    <!-- Pause -->
+    <string name="game_jungle_quest_pause_resume">متابعة</string>
+    <string name="game_jungle_quest_pause_hint">إظهار التلميح</string>
+    <string name="game_jungle_quest_pause_restart">إعادة بدء المسار</string>
+    <string name="game_jungle_quest_pause_exit">الخروج من اللعبة</string>
+
+    <!-- Exit confirmation -->
+    <string name="game_jungle_quest_exit_title">الخروج من المسار؟</string>
+    <string name="game_jungle_quest_exit_message">سيضيع تقدمك في هذا المسار.</string>
+    <string name="game_jungle_quest_exit_confirm">خروج</string>
+    <string name="game_jungle_quest_exit_cancel">إلغاء</string>
+
+    <!-- Result -->
+    <string name="game_jungle_quest_result_title">اكتمل المسار!</string>
+    <string name="game_jungle_quest_result_winner">%1$s فاز!</string>
+    <string name="game_jungle_quest_result_draw">استكشاف رائع — تعادل!</string>
+    <string name="game_jungle_quest_result_checkpoints">نقاط التوقف المكتملة: %1$d</string>
+    <string name="game_jungle_quest_result_correct">الإجابات الصحيحة: %1$d</string>
+    <string name="game_jungle_quest_result_wrong">المحاولات اللازمة: %1$d</string>
+    <string name="game_jungle_quest_result_accuracy">الدقة: %%%1$d</string>
+    <string name="game_jungle_quest_result_best_streak">أفضل سلسلة: %1$d</string>
+    <string name="game_jungle_quest_result_total_score">النقاط: %1$d</string>
+    <string name="game_jungle_quest_result_stat_score_label">النقاط</string>
+    <string name="game_jungle_quest_result_stat_checkpoints_label">نقاط التوقف</string>
+    <string name="game_jungle_quest_result_stat_correct_label">صحيح</string>
+    <string name="game_jungle_quest_result_stat_tries_label">المحاولات</string>
+    <string name="game_jungle_quest_result_stat_accuracy_label">الدقة</string>
+    <string name="game_jungle_quest_result_stat_streak_label">أفضل سلسلة</string>
+    <string name="game_jungle_quest_result_practice_hint">يمكنك التدرب أكثر قليلاً على تحديات %1$s.</string>
+    <string name="game_jungle_quest_result_play_again">العب مرة أخرى</string>
+    <string name="game_jungle_quest_result_change_settings">تغيير الإعدادات</string>
+    <string name="game_jungle_quest_result_back_to_games">العودة إلى الألعاب</string>
+
+    <!-- Errors -->
+    <string name="game_jungle_quest_error_content_unavailable">تعذر تحميل محتوى هذا المسار. يرجى المحاولة مرة أخرى.</string>
+    <string name="game_jungle_quest_error_insufficient_content">لا توجد تحديات كافية لهذه الإعدادات بعد.</string>
+
+    <!-- Accessibility -->
+    <string name="game_jungle_quest_settings">الإعدادات</string>
+    <string name="game_jungle_quest_a11y_option_number">%1$d</string>
+    <string name="game_jungle_quest_a11y_gate_correct_suffix">، صحيح</string>
+    <string name="game_jungle_quest_a11y_gate_incorrect_suffix">، جرّب خيارًا آخر</string>
+    <string name="game_jungle_quest_a11y_shape_triangle">مثلث</string>
+    <string name="game_jungle_quest_a11y_shape_circle">دائرة</string>
+    <string name="game_jungle_quest_a11y_shape_square">مربع</string>
+
+    <!-- Content: الرياضيات -->
+    <string name="game_jungle_quest_content_math_preschool_shape_prompt">اختر البوابة التي تحمل المثلث.</string>
+    <string name="game_jungle_quest_content_math_preschool_biggest_prompt">اختر المسار الذي يحمل أكبر رقم.</string>
+    <string name="game_jungle_quest_content_math_grade1_addition_prompt">اختر المسار الذي يحمل نتيجة 9 + 6.</string>
+    <string name="game_jungle_quest_content_math_grade1_subtraction_prompt">اختر المسار الذي يحمل نتيجة 12 − 5.</string>
+    <string name="game_jungle_quest_content_math_grade2_odd_one_out_prompt">ابحث عن الرقم الفردي بين المجموعة.</string>
+    <string name="game_jungle_quest_content_math_grade2_ascending_prompt">المس الأرقام بالترتيب من الأصغر إلى الأكبر.</string>
+    <string name="game_jungle_quest_content_math_grade2_multiples_of_3_prompt">اختر جميع مضاعفات العدد 3.</string>
+    <string name="game_jungle_quest_content_math_grade2_match_result_prompt">اختر العملية الحسابية التي نتيجتها 18.</string>
+    <string name="game_jungle_quest_content_math_addition_prompt">اختر المسار الذي يحمل نتيجة %1$d + %2$d.</string>
+    <string name="game_jungle_quest_content_math_subtraction_prompt">اختر المسار الذي يحمل نتيجة %1$d − %2$d.</string>
+    <string name="game_jungle_quest_content_math_multiplication_prompt">اختر المسار الذي يحمل نتيجة %1$d × %2$d.</string>
+    <string name="game_jungle_quest_content_math_division_prompt">اختر المسار الذي يحمل نتيجة %1$d ÷ %2$d.</string>
+    <string name="game_jungle_quest_content_math_smallest_prompt">اختر المسار الذي يحمل أصغر رقم.</string>
+    <string name="game_jungle_quest_content_math_descending_prompt">المس الأرقام بالترتيب من الأكبر إلى الأصغر.</string>
+    <string name="game_jungle_quest_content_math_multiples_prompt">اختر جميع مضاعفات العدد %1$d.</string>
+    <string name="game_jungle_quest_content_math_match_result_prompt">اختر العملية الحسابية التي نتيجتها %1$d.</string>
+
+    <!-- Content: اللغة (AR) -->
+    <string name="game_jungle_quest_content_language_starts_with_prompt">اختر الكلمة التي تبدأ بحرف الباء.</string>
+    <string name="game_jungle_quest_content_language_starts_with_opt_1">بالون</string>
+    <string name="game_jungle_quest_content_language_starts_with_opt_2">قطة</string>
+    <string name="game_jungle_quest_content_language_starts_with_opt_3">شمس</string>
+    <string name="game_jungle_quest_content_language_living_prompt">اختر الكائن الحي.</string>
+    <string name="game_jungle_quest_content_language_living_opt_1">قطة</string>
+    <string name="game_jungle_quest_content_language_living_opt_2">كرسي</string>
+    <string name="game_jungle_quest_content_language_living_opt_3">سيارة</string>
+    <string name="game_jungle_quest_content_language_mismatch_prompt">اختر الكلمة التي لا تنتمي إلى المجموعة.</string>
+    <string name="game_jungle_quest_content_language_mismatch_opt_1">تفاحة</string>
+    <string name="game_jungle_quest_content_language_mismatch_opt_2">موزة</string>
+    <string name="game_jungle_quest_content_language_mismatch_opt_3">قلم رصاص</string>
+    <string name="game_jungle_quest_content_language_mismatch_opt_4">برتقالة</string>
+
+    <!-- Content: اللغة (AR) — فئات الفاكهة / الحيوان / الشيء، مع رموز تعبيرية -->
+    <string name="game_jungle_quest_content_language_pick_fruit_prompt">اختر الفاكهة.</string>
+    <string name="game_jungle_quest_content_language_pick_animal_prompt">اختر الحيوان.</string>
+    <string name="game_jungle_quest_content_language_pick_object_prompt">اختر الشيء.</string>
+    <string name="game_jungle_quest_content_language_collect_fruit_prompt">اجمع كل الفواكه.</string>
+    <string name="game_jungle_quest_content_language_collect_animal_prompt">اجمع كل الحيوانات.</string>
+    <string name="game_jungle_quest_content_language_collect_object_prompt">اجمع كل الأشياء.</string>
+
+    <string name="game_jungle_quest_content_word_apple">🍎</string>
+    <string name="game_jungle_quest_content_word_banana">🍌</string>
+    <string name="game_jungle_quest_content_word_orange">🍊</string>
+    <string name="game_jungle_quest_content_word_grape">🍇</string>
+    <string name="game_jungle_quest_content_word_strawberry">🍓</string>
+    <string name="game_jungle_quest_content_word_watermelon">🍉</string>
+    <string name="game_jungle_quest_content_word_pineapple">🍍</string>
+    <string name="game_jungle_quest_content_word_cherry">🍒</string>
+    <string name="game_jungle_quest_content_word_lemon">🍋</string>
+    <string name="game_jungle_quest_content_word_mango">🥭</string>
+    <string name="game_jungle_quest_content_word_cat">🐱</string>
+    <string name="game_jungle_quest_content_word_dog">🐶</string>
+    <string name="game_jungle_quest_content_word_bird">🐦</string>
+    <string name="game_jungle_quest_content_word_fish">🐟</string>
+    <string name="game_jungle_quest_content_word_horse">🐴</string>
+    <string name="game_jungle_quest_content_word_cow">🐮</string>
+    <string name="game_jungle_quest_content_word_sheep">🐑</string>
+    <string name="game_jungle_quest_content_word_chicken">🐔</string>
+    <string name="game_jungle_quest_content_word_turtle">🐢</string>
+    <string name="game_jungle_quest_content_word_elephant">🐘</string>
+    <string name="game_jungle_quest_content_word_chair">🪑</string>
+    <string name="game_jungle_quest_content_word_door">🚪</string>
+    <string name="game_jungle_quest_content_word_ball">⚽</string>
+    <string name="game_jungle_quest_content_word_car">🚗</string>
+    <string name="game_jungle_quest_content_word_book">📚</string>
+    <string name="game_jungle_quest_content_word_pencil">✏️</string>
+    <string name="game_jungle_quest_content_word_clock">🕐</string>
+    <string name="game_jungle_quest_content_word_key">🔑</string>
+    <string name="game_jungle_quest_content_word_umbrella">☂️</string>
+    <string name="game_jungle_quest_content_word_bicycle">🚲</string>
+
+    <plurals name="game_jungle_quest_setting_option_count_option">
+        <item quantity="zero">بدون مسارات</item>
+        <item quantity="one">مسار واحد</item>
+        <item quantity="two">مساران</item>
+        <item quantity="few">%1$d مسارات</item>
+        <item quantity="many">%1$d مسارًا</item>
+        <item quantity="other">%1$d مسار</item>
+    </plurals>
+    <plurals name="game_jungle_quest_setting_checkpoint_count_option">
+        <item quantity="zero">بدون نقاط توقف</item>
+        <item quantity="one">نقطة توقف واحدة</item>
+        <item quantity="two">نقطتا توقف</item>
+        <item quantity="few">%1$d نقاط توقف</item>
+        <item quantity="many">%1$d نقطة توقف</item>
+        <item quantity="other">%1$d نقطة توقف</item>
+    </plurals>
+    <plurals name="game_jungle_quest_setting_time_limit_option">
+        <item quantity="zero">بدون ثوانٍ</item>
+        <item quantity="one">ثانية واحدة</item>
+        <item quantity="two">ثانيتان</item>
+        <item quantity="few">%1$d ثوانٍ</item>
+        <item quantity="many">%1$d ثانية</item>
+        <item quantity="other">%1$d ثانية</item>
+    </plurals>
+</resources>
